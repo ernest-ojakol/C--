@@ -1,6 +1,6 @@
 # Overview
 
-This program is a simple task scheduler in Java.
+This program is a simple to-do list manager in C++.
 
 I did this to get a starter level in C++. I had always wanted to learn C++ but I never had the opportunity to so I took this opportunity.
 
